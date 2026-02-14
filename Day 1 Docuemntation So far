@@ -1,0 +1,14 @@
+Day 1 (Friday, February 14th 2025)
+
+Introduction
+
+I am a junior living in San Diego with a strong interest in AI/ML, electrical engineering, semiconductors, and chip design. This project is my first hands-on AI application, and I am documenting the entire journey from the ground up.
+This documentation is intended for anyone who wants to follow my projects and growth over time. Rather than presenting a “perfect” final product, I focus on learning through mistakes, iteration, and problem-solving. Everything here is an honest record of what I tried, what worked, what didn’t, and what I learned along the way.
+As many great engineers and scientists say, you learn the most from your mistakes. This documentation reflects that philosophy.
+
+Create two folders in VS Code named frontend and backend to separate the client and server logic.
+Open the terminal, confirm your directory using ls, and navigate into the frontend folder using cd frontend.
+Initialize the frontend by running npm create vite@latest and name the project to match the repository.
+Select React + JavaScript as the framework when prompted and allow Vite to complete the setup.
+Install dependencies and start the development server, then open the provided localhost URL to verify the application is running.
+
